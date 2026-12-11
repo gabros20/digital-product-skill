@@ -70,5 +70,35 @@
       "references/seam-rulings.md"
     ],
     "forbidden_references": []
+  },
+  {
+    "id": "map-for-idea-evaluation",
+    "prompt": "Should I turn my side project into a product? A free tool already covers part of it.",
+    "expected_references": [
+      "references/lifecycle-map.md"
+    ],
+    "forbidden_references": [
+      "references/seam-rulings.md"
+    ]
+  },
+  {
+    "id": "coordination-for-idea-research-handoff",
+    "prompt": "I want orchestrate to run deep research on whether my idea is worth selling — prepare the plan file.",
+    "expected_references": [
+      "references/coordination.md",
+      "references/lifecycle-map.md",
+      "references/artifact-convention.md"
+    ],
+    "forbidden_references": []
+  },
+  {
+    "id": "registry-for-exploration-ownership",
+    "prompt": "Who owns exploring a product idea and finding market gaps — product, marketing, or growth?",
+    "expected_references": [
+      "references/seam-rulings.md"
+    ],
+    "forbidden_references": [
+      "references/coordination.md"
+    ]
   }
 ]

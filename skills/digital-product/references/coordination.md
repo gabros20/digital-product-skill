@@ -58,13 +58,26 @@ answered. Before the first stage, in every mode:
 2. Gather the context questions of each pack in the plan's first stage (each pack's "Standalone
    context check", read as its stage is entered; never preload later packs); drop those Context or
    the repo already answers; merge duplicates.
-3. Ask once: one round, at most four questions, highest leverage first, each with a recommended
-   answer ("ok" accepts them all). A second round, also capped at four, is allowed only when an
-   answer changed the direction (a different audience, platform or scope) and opened questions the
-   first round could not have asked; never more than two. What goes unasked or unanswered becomes an `assumed` Context
-   line with its basis, owner pack and cost to reverse; never block on it.
+3. Ask once: one round of fact questions, at most four, highest leverage first, each with a
+   recommended answer ("ok" accepts them all). A second round, also capped at four, is allowed only
+   when an answer changed the direction (a different audience, platform or scope) and opened
+   questions the first round could not have asked; never more than two. What goes unasked or
+   unanswered becomes an `assumed` Context line with its basis, owner pack and cost to reverse;
+   never block on it.
 4. Record answers as `confirmed` Context lines; a later stage repeats steps 2–4 only for its own
    residue.
+
+**The vision, verbatim.** For an idea, the founder's own words are stored whole as the Context
+line `Vision (verbatim)` before any research is briefed, and every brief quotes that line in full.
+A paraphrase is where the product's distinctive combination gets lost and the run ends up judging
+its nearest commodity. Only the founder's own words replace it.
+
+**Facts once, steering in waves.** "Ask once" binds facts. `product`'s Exploration interview
+(`product/references/opportunity.md`) asks steering questions built from new findings (a gap, a
+rival's blind spot, a candidate shape) in waves between research stages: new questions, not
+re-asks, outside the two-round cap. The method is `product`'s; the composer puts each wave to
+the user between stages and records the answers as Context lines or Decisions (a shape chosen,
+parked, or dropped).
 
 Inside a run a pack does not question the user. It reads Context, records new assumptions there,
 and, when one answer truly blocks it, stops with `needs-context` and that one question for the
@@ -112,6 +125,11 @@ entire job is to produce a good plan and get out of the way:
    briefs (contract below), artifact destinations, any ordering constraints, and a pointer to the
    ledger's Context block (`digital-product/LEDGER.md` `## Context`), filled by the merged intake
    before the hand-off, so no worker questions the user.
+   For an idea-evaluation run ("is this worth building / selling?"), the plan also requests the
+   **need-mining**, **capability-matrix**, and **adjacent-segments** research lanes, quotes
+   `Vision (verbatim)` whole in every research brief, and pairs any fact-check (REFUTE) pass with
+   an **EXPAND** pass over the same evidence whose output feeds synthesis. Running them is
+   `orchestrate`'s; the plan only asks.
 2. Invoke `orchestrate` with that plan file. A plan file is exactly its input grammar; strategy
    selection, review gates, and budgets are its decisions, configured by the user.
 3. State split, permanently: `.orchestrate/` holds execution state (briefs-in-flight, worker
@@ -128,6 +146,8 @@ entire job is to produce a good plan and get out of the way:
 # Brief — <stage>: <one-line objective>
 Pack: <skill to load and obey>
 Context: digital-product/LEDGER.md ## Context — read first; do not question the user
+Vision: <Context "Vision (verbatim)", quoted whole — never paraphrased; omit for stages that do
+not shape what the product is>
 Model: <explicitly pinned model/effort tier for this dispatch — an omitted model inherits an
 unintended (often expensive) default; pin the cheapest tier the stage's difficulty honestly needs>
 Inputs: <repo-relative paths + the specific upstream decisions that bind you>
@@ -153,7 +173,10 @@ does not poll for narrative.
 
 ## Validation
 
-- The user was asked at most one round per stage group, and nothing the Context block already held.
+- The user was asked at most one round of facts per stage group, and nothing the Context block
+  already held; steering waves asked only what new findings raised.
+- For an idea, every brief quotes `Vision (verbatim)` whole; a mode-3 idea-evaluation plan
+  requests the three lanes and pairs every fact-check with an EXPAND pass.
 - The chosen mode is recorded in the ledger with its one-line justification.
 - Mode 2 dispatches only stages verified independent; shared-file stages run sequentially.
 - Mode 3 was explicitly requested by the user, and the plan file names artifact destinations
@@ -173,4 +196,8 @@ does not poll for narrative.
 - **Every pack runs its own intake** — the user answers the same "who is it for" four times. Merge
   the questions up front; a pack that still needs one returns `needs-context` instead of asking.
 - **Briefs that inline upstream content** — a brief points at artifacts; pasting the PRD into
-  every brief spends context and drifts from the source.
+  every brief spends context and drifts from the source. The exception is the vision, quoted
+  whole: paraphrased into its nearest commodity, it sends research to find only that.
+- **A fact-check read as a verdict** — a REFUTE pass that kills a claim or finds a missed rival,
+  relayed as "don't build" without its paired EXPAND pass. A refuted claim is not a refuted idea;
+  a rival found is a positioning question (compete, integrate, or own where it fails).

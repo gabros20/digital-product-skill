@@ -9,6 +9,12 @@ all fourteen), keeps every family deliverable in one committed `digital-product/
 thin `LEDGER.md`, and holds the family's dated cross-skill seam rulings — including the ones
 deliberately left contested.
 
+It opens an idea before judging it. Define begins Explore → Validate: a raw idea, "is this worth
+building?" or "should I sell this?" enters `product`'s Explore job, never market sizing; the
+founder's vision is recorded verbatim in the ledger and quoted whole in every brief; and no stop,
+keep-personal, or kill verdict is relayed until an Opportunity map holds ≥3 shapes and the strongest
+reshape has failed too.
+
 It owns the seams and the sequence — none of the domains. It produces routing decisions, stage
 plans, ledger entries, and handoff glue: never a PRD, a design, a line of production code, a test
 verdict, or a forecast. Every specialist works standalone, and the composer's first duty is knowing
@@ -44,10 +50,10 @@ on Codex, Cursor, Antigravity, opencode, Grok Build, and Hermes too.
 
 ## Reference inventory (`skills/digital-product/references/`)
 
-- `lifecycle-map.md` — the eight stages and their default dependency order, where work enters, the minimal path, how artifacts travel between stages, and the lateral seams the linear order hides.
+- `lifecycle-map.md` — the eight stages and their default dependency order (Define begins Explore → Validate), where work enters, the minimal path, how artifacts travel between stages, and the lateral seams the linear order hides.
 - `artifact-convention.md` — the `digital-product/` folder layout, the `LEDGER.md` format and discipline, repo-relative path portability, and the `.orchestrate/` boundary.
 - `coordination.md` — mode selection (in-context, native subagents, hand off to orchestrate), the one-page brief and dense report contracts, and the ledger discipline across all three.
-- `seam-rulings.md` — dated cross-skill rulings, standing ownership splits, the deliberately contested seams, vocabulary law, and the known graceful mis-routes left unfixed on purpose.
+- `seam-rulings.md` — dated cross-skill rulings (latest, 2026-12-11: idea exploration → `product`), standing ownership splits, the deliberately contested seams, vocabulary law, and the known graceful mis-routes left unfixed on purpose.
 
 ## The eight stages and fourteen skills
 

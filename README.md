@@ -115,6 +115,10 @@ npx skills experimental_install
 - **Keeps the artifact home** — all family deliverables land in `digital-product/` at the working
   repo's root, with state in a thin `LEDGER.md`
   ([artifact-convention](skills/digital-product/references/artifact-convention.md)).
+- **Opens an idea before judging it** — "is this worth building?" enters at `product`'s Explore
+  job, not market sizing; the founder's vision is recorded verbatim, and no stop or keep-personal
+  verdict is relayed until an Opportunity map with ≥3 shapes exists and the strongest reshape has
+  failed too ([lifecycle-map](skills/digital-product/references/lifecycle-map.md)).
 - **Holds the seams** — dated cross-skill rulings, deliberately contested boundaries, vocabulary
   law, and known graceful mis-routes
   ([seam-rulings](skills/digital-product/references/seam-rulings.md)).

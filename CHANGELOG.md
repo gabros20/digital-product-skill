@@ -10,6 +10,31 @@ The release procedure synchronizes `.codex-plugin/plugin.json`, this changelog, 
 ### Added
 - Queue unreleased changes here.
 
+## [0.4.0] — 2026-12-11
+
+### Added
+- No verdict before divergence. A raw idea, "is this worth building?" or "should I sell this?"
+  enters at `product`'s new Explore job (`product/references/opportunity.md`), never at market
+  sizing: Define now begins Explore → Validate (`lifecycle-map.md` entry points, minimal paths,
+  handoff chain, failure modes). The composer relays no stop, keep-personal, or kill verdict on an
+  idea until an Opportunity map with ≥3 shapes exists and the strongest reshape has failed too; a
+  refuted claim is not a refuted idea, and a rival found is a data point. SKILL.md Jobs row and
+  universal invariant; AGENTS.md invariant 10.
+- Carry the vision verbatim. `LEDGER.md`'s Context block gains `Vision (verbatim)` — the founder's
+  own words, recorded before any research is briefed — and the ledger gains `## Opportunity map`
+  and `## Shapes considered` pointer sections (`artifact-convention.md`). The brief contract gains
+  a `Vision:` line quoting it whole (`coordination.md`). AGENTS.md invariant 11.
+- `coordination.md` "One merged intake": facts are asked once; steering questions that new
+  findings raise in `product`'s Exploration interview are new questions, asked in waves between
+  research stages, outside the two-round cap. A mode-3 idea-evaluation plan requests
+  `orchestrate`'s need-mining, capability-matrix, and adjacent-segments lanes and pairs every
+  fact-check (REFUTE) pass with an EXPAND pass.
+- Dated ruling (2026-12-11): idea exploration — Explore, the Opportunity map and its shapes, the
+  Exploration interview — is `product`'s; positioning as copy and demand stay `marketing`'s;
+  experiments on a live funnel stay `growth`'s. Vocabulary law for "opportunity".
+- Evals: activation, traversal, output, and compression-ablation cases for idea evaluation, the
+  plan-file lanes, and exploration waves.
+
 ## [0.3.3] — 2026-11-22
 
 ### Changed

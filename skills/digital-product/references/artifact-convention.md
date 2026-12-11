@@ -34,7 +34,7 @@ created on first use; every subsequent deliverable landing in a predictable path
   digital-product/          # all family output — visible, committed
     LEDGER.md               # lifecycle state: stage, decisions, artifacts, next
     research/               # cross-cutting research (market, users, competitors)
-    product/                # PRD, risk register, metric tree, business model
+    product/                # opportunity map, PRD, risk register, metric tree, business model
     design/                 # DESIGN.md, handoff.yaml, journeys, critique records
     architecture/           # ADRs, contracts, NFR budgets, threat model
     frontend/ backend/      # build-stage plans, migration notes, verification loops
@@ -73,6 +73,7 @@ Stage: <current stage or "between <a> and <b>">
 Updated: <date>
 
 ## Context
+- Vision (verbatim): "<the founder's own words for the idea, quoted whole>" (<source>, confirmed)
 - Product: <one line: what it is> (<source>, <confirmed | assumed>)
 - Audience: <who it is for, what they must believe before acting> (…)
 - Primary action / success: <the one thing a user should do; the metric that says it worked> (…)
@@ -88,6 +89,12 @@ Updated: <date>
 ## Plan
 Entry: <stage> — <why>. Path: <stage → stage → …>.
 Skipped: <stage> — <reason>. (one line per skipped stage)
+
+## Opportunity map
+- digital-product/product/opportunity-map.md — <draft | agreed>; shapes: <n>; chosen: <shape or "none yet">
+
+## Shapes considered
+- <shape> — <chosen | parked | dropped> — <why, one line> (digital-product/product/opportunity-map.md)
 
 ## Decisions
 - <date> — <decision, one line> (owner: <pack>)
@@ -110,6 +117,16 @@ Discipline:
   The fields mirror the shared questions of every pack's "Standalone context check"; the Context
   questions themselves are the packs', asked once per run per
   [coordination](coordination.md) "One merged intake".
+- **The vision is the one line never paraphrased.** `Vision (verbatim)` holds the founder's own
+  words, recorded before any research is briefed; every brief quotes it whole
+  ([coordination](coordination.md) "One merged intake"). `Product` is the one-line summary; the
+  vision is the source it summarizes. A correction from the founder replaces the quote in their
+  words; `product`'s Vision playback lives in the opportunity map, not here.
+- **Opportunity map and Shapes considered are pointers.** Both appear once `product`'s Explore has
+  run (otherwise omit them). The map's content — shapes, gap evidence, probes, kill criteria — lives
+  in `digital-product/product/opportunity-map.md`; the ledger names the file, counts the shapes,
+  and keeps one line per shape with its status, so a later "why didn't we build X?" starts from the
+  record. A verdict on the idea is a Decision that names the shape it judged.
 - **Append at every stage transition, decision, and produced artifact — before moving on.** The
   composer's SKILL.md calls this ledger-before-memory: on resume, the ledger and the disk are
   trusted over any recollection of the conversation.
@@ -130,6 +147,8 @@ for runtime skill content.
 ## Validation
 
 - `digital-product/LEDGER.md` exists before any other family artifact is written.
+- When the work concerns an idea, `Vision (verbatim)` is a quote in the founder's words, and no
+  Decision records a verdict on the idea unless `## Opportunity map` names ≥3 shapes.
 - No Context line is asked of the user twice; every `assumed` line names its owner pack and cost to
   reverse.
 - Every artifact the ledger names exists at the named path; every artifact on disk under
@@ -145,6 +164,7 @@ for runtime skill content.
   pointers and single-line decisions.
 - **Context scattered into briefs or pack notes** — a fact the user gave lives once, in the
   Context block; briefs and pack artifacts point at it rather than copying it, so a correction
-  lands everywhere.
+  lands everywhere. The one exception is `Vision (verbatim)`, which briefs quote whole and re-copy
+  from the ledger when the founder corrects it.
 - **A pack invents a parallel state file** — the ledger is the one cross-pack state; pack-internal
   records live inside that pack's subfolder and are pointed to, not duplicated.

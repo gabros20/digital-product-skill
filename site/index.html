@@ -42,7 +42,7 @@
   "name": "digital-product",
   "applicationCategory": "DeveloperApplication",
   "operatingSystem": "Claude Code / agent CLIs",
-  "description": "The composer for the Digital Product Skills family — fourteen independently installable specialist agent skills (product, design, architecture, frontend, backend, ai, data, automation, quality, operate, growth, success, marketing, sales) across eight lifecycle stages, and the fifteenth skill that ties them together. It routes a single-domain request to one named skill and stops, sequences multi-stage work into the minimal set of stages that is actually needed while naming every stage it skipped and why, keeps all family deliverables in one committed digital-product/ folder with a thin LEDGER.md, and holds the family's dated cross-skill seam rulings including the ones deliberately left contested. Coordination escalates only on need: in-context by default, native subagents for genuinely independent stages, and a plan-file handoff to a separate orchestrate skill when explicit multi-agent execution is requested. It owns the seams and the sequence, none of the domains, and produces no PRD, design, production code, or test verdict of its own.",
+  "description": "The composer for the Digital Product Skills family — fourteen independently installable specialist agent skills (product, design, architecture, frontend, backend, ai, data, automation, quality, operate, growth, success, marketing, sales) across eight lifecycle stages, and the fifteenth skill that ties them together. It routes a single-domain request to one named skill and stops, sequences multi-stage work into the minimal set of stages that is actually needed while naming every stage it skipped and why, keeps all family deliverables in one committed digital-product/ folder with a thin LEDGER.md, and holds the family's dated cross-skill seam rulings including the ones deliberately left contested. A raw idea or \"is this worth building?\" enters product's Explore job, never market sizing, and no stop or keep-personal verdict is relayed until an Opportunity map holds at least three shapes. Coordination escalates only on need: in-context by default, native subagents for genuinely independent stages, and a plan-file handoff to a separate orchestrate skill when explicit multi-agent execution is requested. It owns the seams and the sequence, none of the domains, and produces no PRD, design, production code, or test verdict of its own.",
   "url": "https://digital-product-skill.vercel.app/",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "license": "https://opensource.org/licenses/MIT",
@@ -207,6 +207,7 @@
   /* ---- subtraction ------------------------------------------------------------------------ */
   .paths{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:20px}
   @media (max-width:760px){ .paths{grid-template-columns:1fr} }
+  .path.wide{grid-column:1/-1}
   .path{border:1px solid var(--line); border-radius:11px; padding:16px 18px 17px; background:var(--panel); min-width:0}
   .path h3{font-family:ui-monospace,Menlo,monospace; font-size:13.5px; margin:0 0 10px; color:var(--ink); display:flex; align-items:center; gap:8px}
   .path h3 .lu{color:var(--accent); width:16px; height:16px}
@@ -335,7 +336,7 @@
 
   <div class="vidwrap" id="vidwrap"></div>
   <!-- render from remotion/, see remotion/README -->
-  <div class="herofallback trace" role="img" aria-label="The composer has two behaviours. First, route and stop: a request that belongs to exactly one skill — add Stripe checkout to my app — is answered by naming that skill, backend, in one line, with no stage plan and no ceremony, because composing a plan around a one-skill job is pure overhead. Second, sequence with subtraction: a request that spans the lifecycle — take my idea to launch — gets an entry stage, a minimal ordered path along the eight-stage spine, and every stage it does not run named with a reason. For a solo-founder web app the path runs product, design, architecture thin, frontend and backend, quality, operate, with marketing's pre-launch work running alongside the build; data, ai, automation, growth, success, and sales are each skipped with a stated reason rather than silently omitted, because a silent skip reads as coverage that never happened. Each transition appends one line to a ledger file at digital-product slash LEDGER.md, which records the entry stage, the path, the skipped stages with their reasons, and the single next action — so a resumed session trusts the ledger and the disk over any recollection of the conversation.">
+  <div class="herofallback trace" role="img" aria-label="The composer has two behaviours. First, route and stop: a request that belongs to exactly one skill — add Stripe checkout to my app — is answered by naming that skill, backend, in one line, with no stage plan and no ceremony, because composing a plan around a one-skill job is pure overhead. Second, sequence with subtraction: a request that spans the lifecycle — take my idea to launch — gets an entry stage, a minimal ordered path along the eight-stage spine, and every stage it does not run named with a reason. For a solo-founder web app the path runs product (Explore, then Validate), design, architecture thin, frontend and backend, quality, operate, with marketing's pre-launch work running alongside the build; data, ai, automation, growth, success, and sales are each skipped with a stated reason rather than silently omitted, because a silent skip reads as coverage that never happened. Each transition appends one line to a ledger file at digital-product slash LEDGER.md, which records the entry stage, the path, the skipped stages with their reasons, and the single next action — so a resumed session trusts the ledger and the disk over any recollection of the conversation.">
     <div class="tlane">
       <div class="thead"><span class="tnum">behaviour 01</span><span class="tname">route, and stop</span><span class="tsub">one skill is enough → name it, no plan</span></div>
       <div class="tsay"><span class="q">"</span>add Stripe checkout to my app<span class="q">"</span></div>
@@ -367,8 +368,8 @@
       never happened. <code>marketing</code>'s pre-launch work runs alongside the build rather than
       waiting for it.</p>
       <div class="tledger"><span class="k">Stage:</span> Build · <span class="k">Updated:</span> 2026-08-04
-<span class="k">Entry:</span> Define — an idea, nothing built.
-<span class="k">Path:</span> Define → Design → Shape → Build → Assure → Run
+<span class="k">Entry:</span> Define, at Explore — an idea, nothing built.
+<span class="k">Path:</span> Define (Explore → Validate) → Design → Shape → Build → Assure → Run
 <span class="k">Skipped:</span> Improve — no users to measure yet.
 <span class="k">Next:</span> draw the API contract before frontend and backend split (architecture)</div>
     </div>
@@ -385,7 +386,7 @@
   wherever your situation already is. A running product asking "why is churn up" enters at Improve
   and skips nothing that matters.</p>
   <div class="rail">
-    <div class="rcell"><span class="n">01</span><span class="s">Define</span><span class="d">The problem, the user, the business model, the spec.</span><span class="k"><code>product</code></span></div>
+    <div class="rcell"><span class="n">01</span><span class="s">Define</span><span class="d">Explore → Validate: widen the idea into ≥3 shapes, then test the chosen one — problem, user, business model, spec.</span><span class="k"><code>product</code></span></div>
     <div class="rcell"><span class="n">02</span><span class="s">Design</span><span class="d">The experience, ending in a frontend handoff.</span><span class="k"><code>design</code></span></div>
     <div class="rcell"><span class="n">03</span><span class="s">Shape</span><span class="d">Boundaries, contracts, budgets — between Define and Build.</span><span class="k"><code>architecture</code></span></div>
     <div class="rcell"><span class="n">04</span><span class="s">Build</span><span class="d">Five peers, chosen by what the product actually is. They can run in parallel once Shape has drawn the contracts.</span><span class="k"><code>frontend</code><code>backend</code><code>data</code><code>ai</code><code>automation</code></span></div>
@@ -401,7 +402,9 @@
   pre-launch, no-list, no-following reader, and plans launch as an event rather than an
   afterthought.</div>
   <p class="rule"><svg class="lu" aria-hidden="true"><use href="#lu-route"/></svg><span><b>Where you enter is set by what exists, not by the numbers.</b>
-  Idea and nothing built → Define. A spec but no design or system → Design and Shape, concurrently.
+  Idea and nothing built → Define, at Explore. "Is this worth building?" enters there too — never at
+  market sizing or a competitor search, because judging the first framing against its nearest
+  commodity is how a product gets killed for the wrong reasons. A spec but no design or system → Design and Shape, concurrently.
   An inherited codebase with no docs → Shape first, which reads the current state as the state to
   evolve and says plainly what is undocumented. A diagnosis question does not restart the
   lifecycle.</span></p>
@@ -426,7 +429,7 @@
       <div class="mcards">
         <a class="mcard" href="https://product-skill.vercel.app" target="_blank" rel="noopener">
           <span class="nm"><svg class="lu" aria-hidden="true"><use href="#lu-compass"/></svg>product<svg class="lu go" aria-hidden="true"><use href="#lu-arrow-up-right"/></svg></span>
-          <span class="ow">What to build, for whom, why — discovery, strategy, PRDs, pricing and business model, dunning, metrics, risk registers.</span>
+          <span class="ow">What to build, for whom, why — idea exploration (the Opportunity map), discovery, strategy, PRDs, pricing and business model, dunning, metrics, risk registers.</span>
           <span class="dm">product-skill.vercel.app</span>
         </a>
       </div>
@@ -552,7 +555,7 @@
 <section id="subtraction">
   <h2><svg class="lu" aria-hidden="true"><use href="#lu-scissors"/></svg>What it leaves out</h2>
   <p>The composer's job is subtraction. A fourteen-skill plan for a landing page is the composer
-  failing, not being thorough. Four honest minimal paths, with every stage it does not run named and
+  failing, not being thorough. Five honest minimal paths, with every stage it does not run named and
   reasoned — because a stage nobody mentions reads as coverage that never happened.</p>
   <div class="paths">
     <div class="path">
@@ -604,11 +607,24 @@
       </ul>
       <p class="treason">This is the shape most requests actually have. Route and stop.</p>
     </div>
+    <div class="path wide">
+      <h3><svg class="lu" aria-hidden="true"><use href="#lu-compass"/></svg>Evaluating an idea</h3>
+      <div class="prun">
+        <span class="st">product · Explore</span><span class="sep">→</span><span class="st">product · Validate</span>
+      </div>
+      <ul class="pskip">
+        <li><span class="x">everything downstream</span><span>nothing runs until a shape survives. Explore plays the vision back, maps <b>at least three shapes</b> on an Opportunity map, and asks its interview in waves as findings land; Validate then tests the chosen shape.</span></li>
+      </ul>
+      <p class="treason">The verdict, when it comes, names the shape it judged — and no stop or
+      keep-personal call is relayed before the strongest reshape has failed too.</p>
+    </div>
   </div>
   <div class="note"><b>The failure this guards against.</b> Work entering at Build on an unvalidated
   idea is the most expensive way to discover the problem was wrong. The composer names the risk,
   offers Define scoped to a day, and — if you decline — records that choice in the ledger rather than
-  quietly proceeding.</div>
+  quietly proceeding. Its mirror image is just as costly: an idea judged against its nearest
+  commodity — one rival found, "don't build" relayed. The composer sends it back to Explore instead;
+  <b>a rival found is a data point, and a refuted claim is not a refuted idea</b>.</div>
 </section>
 
 <section id="composer">
@@ -632,6 +648,7 @@
       repository root — one subfolder per pack, created on first use, source code never in it.
       State lives in <code>LEDGER.md</code>: <b>one line per entry, pointers not narrative</b>.</p>
       <pre class="ledgerbox"><span class="k">Stage:</span> Assure
+<span class="k">Vision (verbatim):</span> <span class="d">"their words"</span>
 <span class="k">Entry:</span> Define — an idea, nothing built
 <span class="k">Skipped:</span> Improve <span class="d">— no users yet</span>
 <span class="k">Decisions:</span> <span class="d">one line, owner pack</span>
@@ -649,6 +666,7 @@
       <ul class="seamlist">
         <li><b>dunning → product</b> <span class="dt">2026-08-03</span> — ruled, cited to the pack that claims the mechanism in its own voice.</li>
         <li><b>retention: growth reads the trend, success owns the figure</b> <span class="dt">2026-08-03</span> — ruled, split down the middle.</li>
+        <li><b>idea exploration → product</b> <span class="dt">2026-12-11</span> — ruled: shapes and gaps are product's; positioning as copy stays marketing's, live-funnel experiments growth's.</li>
         <li class="open"><b>renewal workflow ↔ expansion-sale close</b> <span class="dt">open</span> — <code>success</code> and <code>sales</code> hold incompatible positions; both are relayed intact, and neither the composer nor either pack adjudicates.</li>
       </ul>
       <p style="margin-top:11px">It also carries standing ownership splits — agent sandboxes, memory
@@ -665,6 +683,9 @@
     <li><b><svg class="lu" aria-hidden="true"><use href="#lu-scale"/></svg>Seams come from the registry</b>A ruled seam is cited with its date; a contested seam is presented as contested.</li>
     <li><b><svg class="lu" aria-hidden="true"><use href="#lu-files"/></svg>Artifacts on disk are the interface</b>A stage hands the next stage file paths, never a summary that replaces the artifact.</li>
     <li><b><svg class="lu" aria-hidden="true"><use href="#lu-shield"/></svg>Never absorb a specialist's knowledge</b>If an answer needs a pack's content, load that pack — don't paraphrase it from a routing table.</li>
+    <li><b><svg class="lu" aria-hidden="true"><use href="#lu-file-check"/></svg>Ask once, record once</b>A fact in the ledger's Context block is never asked again — not by the composer, not by any pack in the run.</li>
+    <li><b><svg class="lu" aria-hidden="true"><use href="#lu-git-fork"/></svg>No verdict before divergence</b>No stop, keep-personal, or kill call on an idea until <code>product</code>'s Opportunity map holds three or more shapes and the strongest reshape has failed too.</li>
+    <li><b><svg class="lu" aria-hidden="true"><use href="#lu-user"/></svg>Carry the vision verbatim</b>The founder's own words land once in the ledger and every brief quotes them whole. A paraphrase is how a product gets flattened into its nearest commodity.</li>
     <li><b><svg class="lu" aria-hidden="true"><use href="#lu-scissors"/></svg>State what was skipped</b>A plan names the stages deliberately not run, and why. A silent skip reads as coverage that never happened.</li>
   </ul>
 </section>
@@ -736,8 +757,8 @@ cd digital-product-skill &amp;&amp; ./install.sh claude
     <div>
       <div class="files"><span class="hl">skills/digital-product/</span>  <span class="d">the skill: SKILL.md (router) + 4 references/</span>
                           <span class="d">lifecycle-map · artifact-convention · coordination · seam-rulings</span>
-<span class="hl">evals/</span>                    <span class="d">4 suites, 31 cases — activation (14), traversal (8), output (6),</span>
-                          <span class="d">compression-ablation (3); repository-only, never installed</span>
+<span class="hl">evals/</span>                    <span class="d">4 suites, 43 cases — activation (17), traversal (11), output (11),</span>
+                          <span class="d">compression-ablation (4); repository-only, never installed</span>
 <span class="hl">scripts/</span>                  <span class="d">install-family (the composer + any subset, each pack from</span>
                           <span class="d">its own repo) · check-sync · lint-skill</span>
 <span class="hl">skills-lock.json</span>          <span class="d">project-scoped install of all 15 via experimental_install</span>

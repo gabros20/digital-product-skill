@@ -50,6 +50,12 @@ single-domain request routes to its pack in one line — no stage plan, no cerem
    there (`references/coordination.md` "One merged intake").
 9. **Repo-relative paths everywhere** — in ledgers, briefs, and research artifacts; the lint's
    portability guard enforces this for runtime content.
+10. **No verdict before divergence.** The composer relays no stop, keep-personal, or kill verdict
+    on an idea until `product`'s Explore has produced an Opportunity map with ≥3 shapes and the
+    strongest reshape has failed too. A refuted claim is not a refuted idea; a rival found is a
+    data point. The composer routes and holds the rule; the Explore method stays in `product`.
+11. **Carry the vision verbatim.** The founder's own words land once in the ledger's Context
+    block as `Vision (verbatim)`, and every brief quotes them whole — never a paraphrase.
 
 ## Required behavior
 

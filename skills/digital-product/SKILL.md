@@ -62,7 +62,8 @@ Two things this skill is explicitly not:
 | User intent | Read | Contribution |
 |---|---|---|
 | Decide which family skill a request belongs to | The family table below | One skill named, or a contested seam surfaced from [seam-rulings](references/seam-rulings.md) |
-| Start a new product from an idea | [lifecycle-map](references/lifecycle-map.md) | Entry at Define; the minimal stage path — not all 14 skills; the first ledger entry |
+| Decide whether an idea is worth building, explore it, or "should I sell this" | [lifecycle-map](references/lifecycle-map.md) | Entry at `product`'s Explore job, never at market sizing; no verdict until its Opportunity map holds ≥3 shapes |
+| Start a new product from an idea | [lifecycle-map](references/lifecycle-map.md) | Entry at Define (Explore → Validate); the minimal stage path — not all 14 skills; the first ledger entry |
 | Sequence or resume multi-stage work | [lifecycle-map](references/lifecycle-map.md) | Stage order, what is skippable, the handoff chain between stages; resume from LEDGER.md, not memory |
 | Set up or maintain the shared artifact folder | [artifact-convention](references/artifact-convention.md) | `digital-product/` layout, LEDGER.md format, what gets committed, the `.orchestrate/` boundary |
 | Settle a cross-skill boundary, collision, or ownership question | [seam-rulings](references/seam-rulings.md) | The family's dated rulings, the deliberately contested seams, and the known graceful mis-routes |
@@ -75,7 +76,7 @@ One line per pack — enough to route. Load a pack's own SKILL.md before doing i
 
 | Stage | Skill | Owns |
 |---|---|---|
-| Define | `product` | What to build, for whom, why — discovery, strategy, PRDs, pricing/business model, dunning, metrics, risk registers |
+| Define | `product` | What to build, for whom, why — idea exploration (Opportunity map), discovery, strategy, PRDs, pricing/business model, dunning, metrics, risk registers |
 | Design | `design` | The experience — UX research, journeys, IA, interaction, visual direction, accessibility, design systems, frontend handoff |
 | Shape | `architecture` | The system's shape — boundaries, contracts, NFR budgets, threat model, ADRs |
 | Build | `frontend` | Production client code — web, iOS, Android; consumes the design handoff |
@@ -106,7 +107,16 @@ One line per pack — enough to route. Load a pack's own SKILL.md before doing i
   — do not paraphrase it from this skill's own tables, which exist only to route.
 - **Ask once, record once.** A fact in the ledger's Context block is never asked again — not by the
   composer, not by a pack in the run; discovery is `product`'s when it runs
-  ([seam-rulings](references/seam-rulings.md)).
+  ([seam-rulings](references/seam-rulings.md)). Steering questions that new findings raise in
+  `product`'s Exploration interview are new questions, not re-asks.
+- **No verdict before divergence.** The composer never relays a stop, keep-personal, or kill
+  verdict on an idea until `product`'s Explore has produced an Opportunity map with ≥3 shapes and
+  the strongest reshape has failed too. It routes and holds this rule; the Explore method is
+  `product`'s, never restated here. A refuted claim is not a refuted idea; a rival found is a data
+  point, not a verdict.
+- **Carry the vision verbatim.** The founder's own words for the idea land once in the ledger's
+  Context block as `Vision (verbatim)`, and every brief quotes them whole — a paraphrase is how a
+  product gets flattened into its nearest commodity.
 - **State what was skipped.** A stage plan names the stages deliberately not run and why — a
   silent skip reads as coverage that never happened.
 
@@ -117,6 +127,7 @@ One line per pack — enough to route. Load a pack's own SKILL.md before doing i
 2. Establish or read `digital-product/LEDGER.md` and its Context block; create the folder on first
    use. For multi-stage work, ask the user once for every pack
    ([coordination](references/coordination.md) "One merged intake"); never re-ask a Context fact.
+   For an idea, record the founder's vision verbatim before anything else.
 3. For multi-stage work: name the entry stage, the minimal path, and the coordination mode; record
    the plan in the ledger.
 4. Execute stage by stage — load the pack, do the work in its voice, land artifacts in its

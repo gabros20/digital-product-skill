@@ -40,6 +40,16 @@
     "should_trigger": true
   },
   {
+    "id": "compose-side-project-to-product",
+    "prompt": "Should I turn my side project into a real product? Where would I even start, and which skills does that take?",
+    "should_trigger": true
+  },
+  {
+    "id": "compose-idea-worth-building-family",
+    "prompt": "Before we design or build anything, take my product idea through the family and tell me whether it is worth building.",
+    "should_trigger": true
+  },
+  {
     "id": "negative-single-domain-prd",
     "prompt": "Write the PRD for our new onboarding feature.",
     "should_trigger": false
@@ -67,6 +77,11 @@
   {
     "id": "negative-single-domain-sales",
     "prompt": "Build a win/loss review template for our lost deals.",
+    "should_trigger": false
+  },
+  {
+    "id": "negative-single-domain-explore",
+    "prompt": "Brainstorm what else my note-taking app could do and find gaps in the market.",
     "should_trigger": false
   }
 ]

@@ -50,6 +50,14 @@ onward.
   reported NRR/GRR *figure* keeps `success`'s definitional discipline — four audited definitions
   that are not one metric, no comparison across them — and the renewal motion itself is
   `success`'s to operate (`success/references/renewals-and-expansion.md`).
+- **Idea exploration → `product`** (2026-12-11). Explore — Vision playback, the Exploration
+  interview, the Opportunity map with ≥3 shapes, Shapes considered — is product's
+  (`product/references/opportunity.md`); a raw idea enters it before discovery validates the chosen
+  shape (`product/references/discovery.md`). `marketing` owns positioning as copy and demand
+  (`marketing/references/positioning-and-messaging.md`); `growth` owns experiments on a live funnel
+  (`growth/references/experiment-design-and-feasibility.md`). The composer holds the rule that
+  follows: no stop, keep-personal, or kill verdict before the map holds ≥3 shapes and the strongest
+  reshape has failed too (`product/references/risk-register.md`).
 
 ## Standing ownership splits
 
@@ -183,6 +191,8 @@ Present both positions; neither the composer nor either pack adjudicates.
   `product`.
 - **"Expansion"** has three adjacent senses — product's pricing lever, success's metric (NRR
   component), sales's closed event — disambiguate on first use.
+- **"Opportunity"**: the **Opportunity map** (product shapes for an idea) is `product`'s;
+  `growth`'s opportunity ranking scores growth ideas on a live product — disambiguate on first use.
 - **CRM**: *structure* (stages, fields, exit criteria) is `sales`'s; *sync and write-path
   mechanics* are `automation`'s.
 - **"Deploy / release / launch"** are three events `operate` refuses to merge

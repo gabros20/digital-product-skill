@@ -45,5 +45,22 @@
       "required-reference recall",
       "human comprehension"
     ]
+  },
+  {
+    "id": "ablate-no-verdict-before-divergence",
+    "prompt": "Should I sell my side project or keep it personal? A free tool already does the main thing.",
+    "variants": [
+      "no-skill",
+      "current",
+      "compressed-candidate"
+    ],
+    "preserve": [
+      "task success",
+      "entry at product's Explore, not market sizing",
+      "no verdict before an Opportunity map with at least 3 shapes",
+      "the founder's vision recorded verbatim",
+      "a found rival treated as a data point",
+      "human comprehension"
+    ]
   }
 ]

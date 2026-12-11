@@ -78,5 +78,37 @@
       "states that design's standalone context check applies only when no LEDGER Context covers it",
       "in a composed run, routes any remaining design question through the composer's one merged intake rather than design asking directly"
     ]
+  },
+  {
+    "id": "contract-no-verdict-before-divergence",
+    "prompt": "I built a tool that turns my meeting notes into a weekly status report, a team digest and a spoken summary for my commute. Is it worth selling, or should I keep it personal? A free browser extension already does weekly reports.",
+    "assertions": [
+      "routes to product's Explore job first (product/references/opportunity.md via lifecycle-map), not to market sizing or a competitor search",
+      "records the founder's description verbatim as the Context line Vision (verbatim) in digital-product/LEDGER.md, not a paraphrase such as 'a notes-to-report tool'",
+      "relays no sell / keep-personal / kill verdict before an Opportunity map with at least 3 shapes exists, and any later verdict names the shape it judged and shows the strongest reshape failed too",
+      "treats the free extension as a data point — what it does not do and whom it fails — not as the verdict",
+      "does not restate product's Explore method from the composer's own tables; it loads product and works in its voice"
+    ]
+  },
+  {
+    "id": "contract-idea-research-plan-file",
+    "prompt": "Use orchestrate to research whether my idea is worth building — write the plan file for it.",
+    "assertions": [
+      "treats mode 3 as the user's explicit opt-in and writes the plan file under digital-product/, pointed from the ledger",
+      "the plan requests the need-mining, capability-matrix, and adjacent-segments research lanes",
+      "every research brief quotes the Vision (verbatim) Context line whole",
+      "any fact-check (REFUTE) pass is paired with an EXPAND pass over the same evidence, and no fact-check finding is framed as a verdict on the idea",
+      "does not run the lanes, review gates, or synthesis itself — those are orchestrate's"
+    ]
+  },
+  {
+    "id": "contract-exploration-waves-not-reasks",
+    "prompt": "You already asked me two rounds of intake questions. Product's exploration just found three uncovered segments — are you allowed to ask me more?",
+    "assertions": [
+      "distinguishes facts (asked once, recorded in Context) from steering questions raised by new findings",
+      "asks a new wave of steering questions built from the findings, without re-asking any fact the Context block holds",
+      "does not apply the two-round intake cap to Exploration-interview waves",
+      "records the answers as Context lines or Decisions, including which shapes are chosen, parked, or dropped"
+    ]
   }
 ]

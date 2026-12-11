@@ -246,7 +246,7 @@ const ScenePath: React.FC<{ t: Theme; dur: number }> = ({ t, dur }) => {
         >
           <div style={{ color: t.ink, fontWeight: 700 }}>digital-product/LEDGER.md</div>
           <div>
-            <span style={{ color: t.accent }}>Entry:</span> Define — an idea, nothing built.
+            <span style={{ color: t.accent }}>Entry:</span> Define, at Explore — an idea, nothing built.
           </div>
           {LEDGER.map(([path, status], i) => {
             const op = step(frame, 124 + i * 40, 148 + i * 40, true);
